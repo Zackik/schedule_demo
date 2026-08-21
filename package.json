@@ -1,0 +1,13 @@
+{
+  "name": "qt-desktop-app-placeholder",
+  "version": "1.0.0",
+  "description": "Placeholder for AI Studio preview",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'No build needed for placeholder'"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
